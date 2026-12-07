@@ -18,8 +18,8 @@ your niche in one phrase
    ↓  split into axes: tool × domain
 account discovery: display-name search, bio search, hashtags
    ↓  ranked by where the axes matched
-120–200 candidates → core / adjacent / small-with-breakouts
-   ↓  you confirm 10–15 → roster is cached
+a ready shortlist of 15: core + adjacent, all three size bands
+   ↓  you edit it → roster is cached
 30 reels per account → each account's median → who cleared it
    ↓  winners transcribed locally
 12 × 11 matrix: what the video does × what you see in it
@@ -94,7 +94,7 @@ Four phrases in plain language:
 
 | You type | What happens |
 |---|---|
-| `find accounts in the <niche> niche` | discovery runs, you get a ranked candidate list |
+| `find accounts in the <niche> niche` | discovery runs, you get a ready shortlist of 15 |
 | `confirmed: @a, @b, @c` | the roster is cached and reused from then on |
 | `run the roster` | scan, median per account, winners, matrix |
 | `ideas from the gaps` | 3 ideas for the strongest open cells |
